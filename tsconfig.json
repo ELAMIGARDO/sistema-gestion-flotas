@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "allowJs": true,
+    "checkJs": false,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "forceConsistentCasingInFileNames": true,
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src"],
+  "exclude": [
+    "node_modules",
+    "dist",
+    // Preexistentes: contienen secuencias "\n" literales (JS invalido) y no se usan.
+    // Se excluyen del typecheck hasta corregirlos o eliminarlos en la Fase 3.
+    "src/services/conductorService.js",
+    "src/services/gastoService.js",
+    "src/services/mantenimientoService.js",
+    "src/services/vehiculoService.js",
+    "src/services/viajeService.js"
+  ]
+}
