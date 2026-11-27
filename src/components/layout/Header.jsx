@@ -1,7 +1,7 @@
 import { Bell, ChevronDown } from 'lucide-react'
 import { useLocation } from 'react-router-dom'
-import { useAuth } from '../../context/AuthContext'
-import { modules } from '../../data/moduleConfig'
+import { useAuth } from '@/features/auth/hooks/AuthContext'
+import { modules } from '@/mocks/moduleConfig'
 
 export default function Header() {
   const location = useLocation()

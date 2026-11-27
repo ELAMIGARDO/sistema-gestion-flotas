@@ -26,10 +26,10 @@
     "dist",
     // Preexistentes: contienen secuencias "\n" literales (JS invalido) y no se usan.
     // Se excluyen del typecheck hasta corregirlos o eliminarlos en la Fase 3.
-    "src/services/conductorService.js",
-    "src/services/gastoService.js",
-    "src/services/mantenimientoService.js",
-    "src/services/vehiculoService.js",
-    "src/services/viajeService.js"
+    "src/features/conductores/services/conductorService.js",
+    "src/features/gastos/services/gastoService.js",
+    "src/features/mantenimientos/services/mantenimientoService.js",
+    "src/features/vehiculos/services/vehiculoService.js",
+    "src/features/viajes/services/viajeService.js"
   ]
 }

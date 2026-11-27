@@ -1,0 +1,1 @@
+import { createResourceService } from '@/lib/resourceService'\nexport const mantenimientoService = createResourceService('/mantenimientos')\n

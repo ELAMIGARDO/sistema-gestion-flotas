@@ -1,7 +1,7 @@
 import { ArrowUpRight, CheckCircle2, Truck, UsersRound, Route, Wallet, Wrench, AlertTriangle } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { dashboardData } from '../../data/demoData'
-import StatusBadge from '../../components/common/StatusBadge'
+import { dashboardData } from '@/mocks/demoData'
+import StatusBadge from '@/components/ui/StatusBadge'
 
 const icons = {truck:Truck,check:CheckCircle2,users:UsersRound,route:Route,wallet:Wallet,wrench:Wrench}
 export default function Dashboard() {

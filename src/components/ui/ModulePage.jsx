@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Plus, Search, SlidersHorizontal, X, FileDown, Eye, Pencil, Trash2 } from 'lucide-react'
 import { toast } from 'sonner'
-import Modal from '../../components/common/Modal'
-import ResourceForm from '../../components/common/ResourceForm'
-import DataTable from '../../components/common/DataTable'
-import StatusBadge from '../../components/common/StatusBadge'
+import Modal from './Modal'
+import ResourceForm from './ResourceForm'
+import DataTable from './DataTable'
+import StatusBadge from './StatusBadge'
 
 function useModuleRows(module) {
   const storageKey = `sgfv_${module.key}`

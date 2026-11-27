@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { ArrowRight, ChartNoAxesCombined, Eye, EyeOff, LockKeyhole, MapPin, ShieldCheck, Truck, UserRound, Warehouse, Route } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
 import { toast } from 'sonner'
-import { useAuth } from '../../context/AuthContext'
+import { useAuth } from '@/features/auth/hooks/AuthContext'
 
 export default function Login() {
   const [username,setUsername] = useState('operaciones.demo')

@@ -1,1 +1,0 @@
-import { createResourceService } from './resourceService'\nexport const viajeService = createResourceService('/viajes')\n

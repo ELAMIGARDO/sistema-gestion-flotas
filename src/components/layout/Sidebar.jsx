@@ -1,6 +1,6 @@
 import { NavLink } from 'react-router-dom'
 import { LayoutDashboard, Truck, UsersRound, Route, Wallet, Wrench, Search, ShieldCheck, LogOut } from 'lucide-react'
-import { useAuth } from '../../context/AuthContext'
+import { useAuth } from '@/features/auth/hooks/AuthContext'
 
 const links = [
   {to:'/',label:'Inicio',icon:LayoutDashboard,end:true},
